@@ -1,5 +1,14 @@
 # 21 Aprile 2017
 ## Time & Location:
+* start: 18.30
+* end: 
+* location: home
+## Work Action:
+### Drawing
+### Coding
+
+# 21 Aprile 2017 [45m]
+## Time & Location:
 * start: 8.30
 * end: 9.15
 * location: university

@@ -1,1 +1,1 @@
-(Journal)[https://github.com/nicolalandro/TankGame/wiki/Jurnal]
+[Journal](https://github.com/nicolalandro/TankGame/wiki/Jurnal)

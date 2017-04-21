@@ -1,7 +1,7 @@
 # 21 Aprile 2017 []
 ## Time & Location:
-* start: 18.30
-* end: 
+* start1: 18.30
+* end1: 19.00
 * location: home
 ## Work Action:
 ### Drawing

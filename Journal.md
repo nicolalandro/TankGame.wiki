@@ -9,6 +9,7 @@
 ### Drawing
 * Selection Tank
 ### Coding
+* Menu Option View & Logic for exit and option
 
 # 21 Aprile 2017 [45m]
 ## Time & Location:

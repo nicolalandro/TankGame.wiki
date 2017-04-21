@@ -2,9 +2,12 @@
 ## Time & Location:
 * start1: 18.30
 * end1: 19.00
+* start2: 18.20
+* end2: 
 * location: home
 ## Work Action:
 ### Drawing
+* Selection Tank
 ### Coding
 
 # 21 Aprile 2017 [45m]

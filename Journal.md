@@ -1,4 +1,4 @@
-# 21 Aprile 2017 []
+# 21 Aprile 2017 [1h 0m]
 ## Time & Location:
 * start1: 18.30
 * end1: 19.00

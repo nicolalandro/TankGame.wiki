@@ -2,8 +2,8 @@
 ## Time & Location:
 * start1: 18.30
 * end1: 19.00
-* start2: 18.20
-* end2: 
+* start2: 19.20
+* end2: 19.50
 * location: home
 ## Work Action:
 ### Drawing

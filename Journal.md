@@ -1,11 +1,12 @@
-# 23 Aprile 2017 []
+# 23 Aprile 2017 [45m]
 ## Time & Location:
 * start: 14:00
-* end
+* end: 14.45
 * location: home
 ## Work Action:
 ### Drawing
 ### Coding
+* Game Scene with a Tank and an Analog
 
 # 21 Aprile 2017 [1h 0m]
 ## Time & Location:

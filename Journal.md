@@ -1,8 +1,8 @@
 # 23 Aprile 2017 []
 ## Time & Location:
-#start: 14:00
-#end
-#location: home
+* start: 14:00
+* end
+* location: home
 ## Work Action:
 ### Drawing
 ### Coding
